@@ -122,9 +122,8 @@ export const About = () => {
             </div>
             <p className="mt-5 max-w-3xl text-sm leading-6 text-foreground/50">
               Outside work, I volunteer with a non profit organization called
-              Build and Ball, follow basketball, watch anime, and spending high
-              quality time with my wife and our 5lbs self-appointed Head of
-              Security, Chester.
+              Build and Ball, playing basketball, watching anime, lifting heavy
+              weights, and competing in competitive gaming.
             </p>
           </div>
 
@@ -152,8 +151,8 @@ export const About = () => {
             />
             <div className="text-center mt-8">
               <GradientCta
-                href="/FullStackResume2026.docx"
-                download="Resume.pdf"
+                href="/FullStackBIResume2026.pdf"
+                download="JustinAlcendorResume.pdf"
               >
                 Download CV{" "}
                 <span aria-hidden="true" className="ml-2">
